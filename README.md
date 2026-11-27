@@ -1,15 +1,15 @@
 <div align="center">
 
-# Hi, I'm Rohini Chaudhary
+# Rohini Chaudhary
 
 ### AI and Full-Stack Developer
 
 I build practical applications that combine thoughtful user experiences, web development, and machine learning to solve real-world problems.
 
 <p>
-  <a href="https://www.linkedin.com/in/rohinichaudhary"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/rohinichaudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 </div>
@@ -61,6 +61,11 @@ I build practical applications that combine thoughtful user experiences, web dev
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=compact&hide_border=true&theme=transparent" height="165" alt="Rohini's top languages">
 
 </div>
+
+## Education
+
+- **Master of Computer Applications (MCA)**
+- **Bachelor of Computer Applications (BCA)**
 
 ## Let's connect
 
