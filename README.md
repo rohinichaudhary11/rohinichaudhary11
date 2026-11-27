@@ -69,10 +69,6 @@ I build practical applications that combine thoughtful user experiences, web dev
 
 ## Let's connect
 
-I'm open to learning opportunities, collaborations, internships, and conversations around software development, AI, and meaningful technology.
-
-- [LinkedIn](https://www.linkedin.com/in/rohinichaudhary)
-- [Email](mailto:rohini.chaudhary1108@gmail.com)
-- [GitHub](https://github.com/rohinichaudhary11)
+[LinkedIn](https://www.linkedin.com/in/rohinichaudhary) - [Email](mailto:rohini.chaudhary1108@gmail.com)
 
 
