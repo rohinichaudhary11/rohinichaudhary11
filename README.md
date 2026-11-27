@@ -64,8 +64,8 @@ I build practical applications that combine thoughtful user experiences, web dev
 
 ## Education
 
-- **Master of Computer Applications (MCA)**
-- **Bachelor of Computer Applications (BCA)**
+- **Master of Computer Applications**, KIET Group of Institutions, Ghaziabad (2025-27), CGPA 8.0 (throughout 3rd semester)
+- **Bachelor of Computer Applications**, CCSU, Meerut (2022-25), CGPA 7.8
 
 ## Let's connect
 
