@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=200&section=header&text=Rohini%20Chaudhary&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Rohini Chaudhary header">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+practical+AI-powered+solutions;Exploring+web+development+and+machine+learning;Turning+ideas+into+impactful+applications" alt="Animated developer focus lines"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C084FC&center=true&vCenter=true&width=700&lines=Building+practical+AI-powered+solutions;Exploring+web+development+and+machine+learning;Turning+ideas+into+impactful+applications" alt="Animated developer focus lines"></a>
 
 <p>
   <a href="https://www.linkedin.com/in/rohinichaudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -77,12 +77,6 @@ I build practical applications that combine thoughtful user experiences, web dev
 
 <img src="https://github-readme-stats.vercel.app/api?username=rohinichaudhary11&show_icons=true&hide_border=true&theme=transparent" height="165" alt="Rohini's GitHub stats">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=compact&hide_border=true&theme=transparent" height="165" alt="Rohini's top languages">
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohinichaudhary11&bg_color=ffffff00&color=3776AB&line=3776AB&point=24292F&area=true&hide_border=true" alt="Rohini's contribution activity graph">
 
 </div>
 
