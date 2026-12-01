@@ -25,16 +25,6 @@
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:1E293B&height=70&section=header&text=Currently%20exploring&fontSize=34&fontColor=F1F5F9" alt="Currently exploring" width="100%">
-</p>
-
-<div align="center">
-
-Java &nbsp;·&nbsp; Data Structures & Algorithms &nbsp;·&nbsp; Backend Development &nbsp;·&nbsp; RAG &nbsp;·&nbsp; Cybersecurity
-
-</div>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:1E293B&height=70&section=header&text=Technology%20arsenal&fontSize=34&fontColor=F1F5F9" alt="Technology arsenal" width="100%">
 </p>
 
@@ -93,22 +83,6 @@ Java &nbsp;·&nbsp; Data Structures & Algorithms &nbsp;·&nbsp; Backend Developm
 <img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" width="80%" alt="GitHub streak">
 <br>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohinichaudhary11&bg_color=0B1220&color=F1F5F9&line=38BDF8&point=34D399&area=true&hide_border=true" width="95%" alt="Contribution activity graph">
-
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:1E293B&height=70&section=header&text=Contribution%20journey&fontSize=34&fontColor=F1F5F9" alt="Contribution journey" width="100%">
-</p>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/gh-pages/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/gh-pages/github-snake.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/gh-pages/github-snake-dark.svg" width="95%">
-</picture>
-
-<sub>The contribution animation is generated automatically by the profile repository workflow.</sub>
 
 </div>
 
