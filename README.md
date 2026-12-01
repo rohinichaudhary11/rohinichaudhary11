@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:A78BFA,100:0B1220&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:A78BFA,100:0B1220&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=38BDF8&center=true&vCenter=true&width=860&height=55&lines=AI+%26+Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Exploring+Cybersecurity;Building+Intelligent+Applications" alt="Typing animation">
 
