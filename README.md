@@ -1,54 +1,77 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=200&section=header&text=Rohini%20Chaudhary&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Rohini Chaudhary header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:A78BFA,100:0B1220&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C084FC&center=true&vCenter=true&width=700&lines=Building+practical+AI-powered+solutions;Exploring+web+development+and+machine+learning;Turning+ideas+into+impactful+applications" alt="Animated developer focus lines"></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=38BDF8&center=true&vCenter=true&width=860&height=55&lines=AI+%26+Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Exploring+Cybersecurity;Building+Intelligent+Applications" alt="Typing animation">
 
 <p>
-  <a href="https://www.linkedin.com/in/rohinichaudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/rohinichaudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=rohinichaudhary11&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views">
 </p>
-
-I build practical applications that combine thoughtful user experiences, web development, and machine learning to solve real-world problems.
 
 </div>
 
+<p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence, machine learning and application security, combining technical problem-solving with thoughtful user experiences.</p>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=About%20me&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated About me heading">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=About%20me&fontSize=34&fontColor=F1F5F9" alt="About me" width="100%">
 </p>
 
-- Interested in full-stack development, applied machine learning, and AI-powered products
-- Enjoy turning ideas into usable, end-to-end applications
-- Developing technical expertise in **Java, Data Structures & Algorithms, Full-Stack Development, and Problem-Solving**.
-- Currently serving as a **Student Placement Coordinator (SPC)**, with experience in leadership, team management, communication, and organizational skills.
+- 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
+- 🤖 Interested in AI-powered products, applied machine learning, RAG and practical full-stack applications.
+- 🧩 Building end-to-end applications with Python, JavaScript, React, backend services and data-driven workflows.
+- 📚 Exploring Java, data structures and algorithms, backend development, cybersecurity and web application security.
+- 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Tech%20stack&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Tech stack heading">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Currently%20exploring&fontSize=34&fontColor=F1F5F9" alt="Currently exploring" width="100%">
 </p>
 
 <div align="center">
 
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Backend and databases**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Machine learning**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Languages and tools**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+Java &nbsp;·&nbsp; Data Structures & Algorithms &nbsp;·&nbsp; Backend Development &nbsp;·&nbsp; RAG &nbsp;·&nbsp; Cybersecurity
 
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Featured%20projects&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Featured projects heading">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Technology%20arsenal&fontSize=34&fontColor=F1F5F9" alt="Technology arsenal" width="100%">
+</p>
+
+<div align="center">
+
+**Programming languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+
+**Frontend development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Backend development**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+
+**AI and machine learning**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-A78BFA?style=for-the-badge) ![LangGraph](https://img.shields.io/badge/LangGraph-1C1C1C?style=for-the-badge)
+
+**Tools and platforms**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=111827)
+
+**Security interests**
+
+![Web application security](https://img.shields.io/badge/Web%20Application%20Security-0B1220?style=for-the-badge&logo=owasp&logoColor=34D399) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111C2E?style=for-the-badge&logo=shield&logoColor=34D399)
+
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Featured%20projects&fontSize=34&fontColor=F1F5F9" alt="Featured projects" width="100%">
 </p>
 
 | Project | What it does | Stack | Links |
@@ -59,31 +82,61 @@ I build practical applications that combine thoughtful user experiences, web dev
 | **Civora** | AI-powered urban intelligence platform for clearer, safer, and more connected citizen experiences. Explore city signals, understand locality patterns, report civic issues, and learn from evidence-backed knowledge. | React, TypeScript, Vite, FastAPI, Python, PostgreSQL, Leaflet, LangGraph | [Live](https://civora-city.vercel.app) - [Code](https://github.com/rohinichaudhary11/Civora-AI-Powered-Urban-Intelligence) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=GitHub%20activity&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated GitHub activity heading">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=GitHub%20analytics&fontSize=34&fontColor=F1F5F9" alt="GitHub analytics" width="100%">
 </p>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rohinichaudhary11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b1020&title_color=9aa5ff&icon_color=9aa5ff" height="190" alt="Rohini's GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=donut&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=9aa5ff" height="190" alt="Rohini's top languages">
+<img src="https://github-readme-stats.vercel.app/api?username=rohinichaudhary11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B1220&title_color=38BDF8&icon_color=A78BFA&text_color=F1F5F9" height="190" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=donut&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=F1F5F9" height="190" alt="Top languages">
 <br>
-<img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=0b1020&ring=9aa5ff&fire=9aa5ff&currStreakLabel=9aa5ff" width="80%" alt="Rohini's GitHub streak">
+<img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" width="80%" alt="GitHub streak">
+<br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohinichaudhary11&bg_color=0B1220&color=F1F5F9&line=38BDF8&point=34D399&area=true&hide_border=true" width="95%" alt="Contribution activity graph">
 
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Education&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Education heading">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Contribution%20journey&fontSize=34&fontColor=F1F5F9" alt="Contribution journey" width="100%">
 </p>
 
-- **Master of Computer Applications**, KIET Group of Institutions, Ghaziabad (2025-27), CGPA 8.0 (throughout 3rd semester)
-- **Bachelor of Computer Applications**, CCSU, Meerut (2022-25), CGPA 7.8
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/gh-pages/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/gh-pages/github-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/gh-pages/github-snake-dark.svg" width="95%">
+</picture>
+
+<sub>The contribution animation is generated automatically by the profile repository workflow.</sub>
+
+</div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Let's%20connect&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Let's connect heading">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
 </p>
 
-Open to collaborating on innovative projects, exploring new technologies, and connecting with like-minded developers. [LinkedIn](https://www.linkedin.com/in/rohinichaudhary) - [Email](mailto:rohini.chaudhary1108@gmail.com)
+- **Master of Computer Applications** — KIET Group of Institutions, Ghaziabad (2025–2027)
+- **Bachelor of Computer Applications** — Chaudhary Charan Singh University, Meerut (2022–2025)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=100&section=footer&animation=twinkling" alt="Animated footer background">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Let's%20connect&fontSize=34&fontColor=F1F5F9" alt="Let's connect" width="100%">
+</p>
 
+<div align="center">
 
+Always interested in meaningful collaborations, innovative ideas and opportunities to build impactful technology.
+
+<a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/rohinichaudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
+</div>
+
+<div align="center">
+
+Thanks for visiting my GitHub profile. Let's build something meaningful together!
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:A78BFA,100:0B1220&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
