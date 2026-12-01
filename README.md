@@ -15,7 +15,7 @@ I build practical applications that combine thoughtful user experiences, web dev
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=About%20me&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated About me heading">
+  <img width="600" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=About%20me&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated About me heading">
 </p>
 
 - Interested in full-stack development, applied machine learning, and AI-powered products
@@ -24,7 +24,7 @@ I build practical applications that combine thoughtful user experiences, web dev
 - Currently serving as a **Student Placement Coordinator (SPC)**, with experience in leadership, team management, communication, and organizational skills.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Tech%20stack&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Tech stack heading">
+  <img width="600" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Tech%20stack&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Tech stack heading">
 </p>
 
 ### Languages
@@ -67,7 +67,7 @@ I build practical applications that combine thoughtful user experiences, web dev
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Featured%20projects&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Featured projects heading">
+  <img width="600" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Featured%20projects&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Featured projects heading">
 </p>
 
 | Project | What it does | Stack | Links |
@@ -78,7 +78,7 @@ I build practical applications that combine thoughtful user experiences, web dev
 | **Civora** | AI-powered urban intelligence platform for clearer, safer, and more connected citizen experiences. Explore city signals, understand locality patterns, report civic issues, and learn from evidence-backed knowledge. | React, TypeScript, Vite, FastAPI, Python, PostgreSQL, Leaflet, LangGraph | [Live](https://civora-city.vercel.app) - [Code](https://github.com/rohinichaudhary11/Civora-AI-Powered-Urban-Intelligence) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=GitHub%20activity&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated GitHub activity heading">
+  <img width="600" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=GitHub%20activity&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated GitHub activity heading">
 </p>
 
 <div align="center">
@@ -89,14 +89,14 @@ I build practical applications that combine thoughtful user experiences, web dev
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Education&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Education heading">
+  <img width="600" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Education&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Education heading">
 </p>
 
 - **Master of Computer Applications**, KIET Group of Institutions, Ghaziabad (2025-27), CGPA 8.0 (throughout 3rd semester)
 - **Bachelor of Computer Applications**, CCSU, Meerut (2022-25), CGPA 7.8
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Let's%20connect&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Let's connect heading">
+  <img width="600" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF69B4,50:9B59B6,100:6A0DAD&height=80&section=header&text=Let's%20connect&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Animated Let's connect heading">
 </p>
 
 Open to collaborating on innovative projects, exploring new technologies, and connecting with like-minded developers. [LinkedIn](https://www.linkedin.com/in/rohinichaudhary) - [Email](mailto:rohini.chaudhary1108@gmail.com)
