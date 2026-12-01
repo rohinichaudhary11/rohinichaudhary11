@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1220,100:111C2E&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=38BDF8&center=true&vCenter=true&width=860&height=55&lines=AI+%26+Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Exploring+Cybersecurity;Building+Intelligent+Applications" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=38BDF8&center=true&vCenter=true&width=860&height=55&lines=AI+%26+Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Building+Intelligent+Applications" alt="Typing animation">
 
 <p>
   <a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"></a>
@@ -12,7 +12,7 @@
 
 </div>
 
-<p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence, machine learning and application security, combining technical problem-solving with thoughtful user experiences.</p>
+<p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence and machine learning, combining technical problem-solving with thoughtful user experiences.</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:1E293B&height=70&section=header&text=About%20me&fontSize=34&fontColor=F1F5F9" alt="About me" width="100%">
@@ -21,7 +21,7 @@
 - 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
 - 🤖 Interested in AI-powered products, applied machine learning, RAG and practical full-stack applications.
 - 🧩 Building end-to-end applications with Python, JavaScript, React, backend services and data-driven workflows.
-- 📚 Exploring Java, data structures and algorithms, backend development, cybersecurity and web application security.
+- 📚 Exploring Java, data structures and algorithms, backend development and data-driven workflows.
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
@@ -53,10 +53,6 @@
 **Tools and platforms**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=111827)
-
-**Security interests**
-
-![Web application security](https://img.shields.io/badge/Web%20Application%20Security-0B1220?style=for-the-badge&logo=owasp&logoColor=34D399) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111C2E?style=for-the-badge&logo=shield&logoColor=34D399)
 
 </div>
 
