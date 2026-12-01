@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:A78BFA,100:0B1220&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:DB2777,100:1F1235&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=38BDF8&center=true&vCenter=true&width=860&height=55&lines=AI+%26+Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Building+Intelligent+Applications" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=DB2777&center=true&vCenter=true&width=860&height=55&lines=Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Building+Intelligent+Applications" alt="Typing animation">
 
 <p>
-  <a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/rohinichaudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=rohinichaudhary11&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views">
+  <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=rohinichaudhary11&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views">
 </p>
 
 </div>
@@ -15,7 +15,7 @@
 <p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence and machine learning, combining technical problem-solving with thoughtful user experiences.</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=About%20me&fontSize=34&fontColor=F1F5F9" alt="About me" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=About%20me&fontSize=34&fontColor=F1F5F9" alt="About me" width="100%">
 </p>
 
 - 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
@@ -25,7 +25,7 @@
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Technology%20arsenal&fontSize=34&fontColor=F1F5F9" alt="Technology arsenal" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Technology%20arsenal&fontSize=34&fontColor=F1F5F9" alt="Technology arsenal" width="100%">
 </p>
 
 <div align="center">
@@ -57,7 +57,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Featured%20projects&fontSize=34&fontColor=F1F5F9" alt="Featured projects" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Featured%20projects&fontSize=34&fontColor=F1F5F9" alt="Featured projects" width="100%">
 </p>
 
 | Project | What it does | Stack | Links |
@@ -68,29 +68,29 @@
 | **Civora** | AI-powered urban intelligence platform for clearer, safer, and more connected citizen experiences. Explore city signals, understand locality patterns, report civic issues, and learn from evidence-backed knowledge. | React, TypeScript, Vite, FastAPI, Python, PostgreSQL, Leaflet, LangGraph | [Live](https://civora-city.vercel.app) - [Code](https://github.com/rohinichaudhary11/Civora-AI-Powered-Urban-Intelligence) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=GitHub%20analytics&fontSize=34&fontColor=F1F5F9" alt="GitHub analytics" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=GitHub%20analytics&fontSize=34&fontColor=F1F5F9" alt="GitHub analytics" width="100%">
 </p>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rohinichaudhary11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B1220&title_color=38BDF8&icon_color=A78BFA&text_color=F1F5F9" height="190" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=donut&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=F1F5F9" height="190" alt="Top languages">
+<img src="https://github-readme-stats.vercel.app/api?username=rohinichaudhary11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=1F1235&title_color=DB2777&icon_color=A855F7&text_color=F1F5F9" height="190" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=donut&theme=tokyonight&hide_border=true&bg_color=1F1235&title_color=DB2777&text_color=F1F5F9" height="190" alt="Top languages">
 <br>
-<img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" width="80%" alt="GitHub streak">
+<img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=1F1235&ring=DB2777&fire=A855F7&currStreakLabel=DB2777" width="80%" alt="GitHub streak">
 <br>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohinichaudhary11&bg_color=0B1220&color=F1F5F9&line=38BDF8&point=34D399&area=true&hide_border=true" width="95%" alt="Contribution activity graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohinichaudhary11&bg_color=1F1235&color=F1F5F9&line=DB2777&point=A855F7&area=true&hide_border=true" width="95%" alt="Contribution activity graph">
 
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
 </p>
 
 - **Master of Computer Applications** — KIET Group of Institutions, Ghaziabad (2025–2027)
 - **Bachelor of Computer Applications** — Chaudhary Charan Singh University, Meerut (2022–2025)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:38BDF8,100:A78BFA&height=70&section=header&text=Let's%20connect&fontSize=34&fontColor=F1F5F9" alt="Let's connect" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Let's%20connect&fontSize=34&fontColor=F1F5F9" alt="Let's connect" width="100%">
 </p>
 
 <div align="center">
@@ -109,4 +109,4 @@ Thanks for visiting my GitHub profile. Let's build something meaningful together
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:A78BFA,100:0B1220&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:DB2777,100:1F1235&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
