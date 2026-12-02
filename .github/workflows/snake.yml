@@ -2,7 +2,7 @@ name: Generate snake animation
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -22,25 +22,6 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Generate GitHub contribution card
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          total=$(gh api graphql \
-            -f login="${{ github.repository_owner }}" \
-            -f query='query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } } } }' \
-            --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
-
-          cat > dist/contribution-summary.svg <<EOF
-          <svg xmlns="http://www.w3.org/2000/svg" width="680" height="190" viewBox="0 0 680 190">
-            <rect width="680" height="190" rx="12" fill="#1F1235" stroke="#3B2A55"/>
-            <text x="40" y="48" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">GitHub Contributions</text>
-            <text x="40" y="82" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="16">Synced with your GitHub profile</text>
-            <text x="40" y="143" fill="#DB2777" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">$total</text>
-            <text x="155" y="141" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="18">total contributions</text>
-          </svg>
-          EOF
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
