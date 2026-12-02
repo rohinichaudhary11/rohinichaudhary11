@@ -15,7 +15,7 @@
 <p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence and machine learning, combining technical problem-solving with thoughtful user experiences.</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=About%20me&fontSize=34&fontColor=F1F5F9" alt="About me" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=About&fontSize=34&fontColor=F1F5F9" alt="About" width="100%">
 </p>
 
 - 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
@@ -25,7 +25,7 @@
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Technology%20arsenal&fontSize=34&fontColor=F1F5F9" alt="Technology arsenal" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Tech%20stack&fontSize=34&fontColor=F1F5F9" alt="Tech stack" width="100%">
 </p>
 
 <div align="center">
@@ -57,7 +57,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Featured%20projects&fontSize=34&fontColor=F1F5F9" alt="Featured projects" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Projects&fontSize=34&fontColor=F1F5F9" alt="Projects" width="100%">
 </p>
 
 | Project | What it does | Stack | Links |
