@@ -91,7 +91,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=DB2777&center=true&vCenter=true&width=980&height=50&lines=Always+interested+in+meaningful+collaborations%2C+innovative+ideas+and+opportunities+to+build+impactful+technology" alt="Always interested in meaningful collaborations, innovative ideas and opportunities to build impactful technology">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=DB2777&center=true&vCenter=true&width=760&height=50&lines=Open+to+meaningful+collaborations" alt="Open to meaningful collaborations">
 
 <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/rohini.chaudhary1108%40gmail.com-1F1235?style=for-the-badge&logo=gmail&logoColor=F1F5F9" alt="Email Rohini Chaudhary"></a>
 
