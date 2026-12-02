@@ -68,17 +68,17 @@
 | **Civora** | AI-powered urban intelligence platform for clearer, safer, and more connected citizen experiences. Explore city signals, understand locality patterns, report civic issues, and learn from evidence-backed knowledge. | React, TypeScript, Vite, FastAPI, Python, PostgreSQL, Leaflet, LangGraph | [Live](https://civora-city.vercel.app) - [Code](https://github.com/rohinichaudhary11/Civora-AI-Powered-Urban-Intelligence) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=GitHub%20analytics&fontSize=34&fontColor=F1F5F9" alt="GitHub analytics" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=GitHub%20Stats&fontSize=34&fontColor=F1F5F9" alt="GitHub Stats" width="100%">
 </p>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rohinichaudhary11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=1F1235&title_color=DB2777&icon_color=A855F7&text_color=F1F5F9" height="190" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohinichaudhary11&layout=donut&theme=tokyonight&hide_border=true&bg_color=1F1235&title_color=DB2777&text_color=F1F5F9" height="190" alt="Top languages">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohinichaudhary11&theme=github_dark" height="190" alt="GitHub stats">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rohinichaudhary11&theme=github_dark" height="190" alt="Top languages">
 <br>
 <img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=1F1235&ring=DB2777&fire=A855F7&currStreakLabel=DB2777" width="80%" alt="GitHub streak">
 <br>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohinichaudhary11&bg_color=1F1235&color=F1F5F9&line=DB2777&point=A855F7&area=true&hide_border=true" width="95%" alt="Contribution activity graph">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohinichaudhary11&theme=github_dark" width="95%" alt="Contribution activity graph">
 
 </div>
 
