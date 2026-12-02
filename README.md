@@ -78,7 +78,11 @@
 <br>
 <img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=1F1235&ring=DB2777&fire=A855F7&currStreakLabel=DB2777" width="80%" alt="GitHub streak">
 <br>
-<img src="./assets/contribution-snake.svg" width="95%" alt="Animated GitHub contribution snake">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/output/github-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/output/github-snake-dark.svg" width="90%">
+</picture>
 
 </div>
 
