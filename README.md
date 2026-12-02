@@ -89,17 +89,11 @@
 - **Master of Computer Applications** — KIET Group of Institutions, Ghaziabad (2025–2027)
 - **Bachelor of Computer Applications** — Chaudhary Charan Singh University, Meerut (2022–2025)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:DB2777&height=70&section=header&text=Let's%20connect&fontSize=34&fontColor=F1F5F9" alt="Let's connect" width="100%">
-</p>
-
 <div align="center">
 
-Always interested in meaningful collaborations, innovative ideas and opportunities to build impactful technology.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=DB2777&center=true&vCenter=true&width=980&height=50&lines=Always+interested+in+meaningful+collaborations%2C+innovative+ideas+and+opportunities+to+build+impactful+technology" alt="Always interested in meaningful collaborations, innovative ideas and opportunities to build impactful technology">
 
-<a href="https://github.com/rohinichaudhary11"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/rohinichaudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/rohini.chaudhary1108%40gmail.com-1F1235?style=for-the-badge&logo=gmail&logoColor=F1F5F9" alt="Email Rohini Chaudhary"></a>
 
 </div>
 
