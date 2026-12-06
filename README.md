@@ -64,7 +64,6 @@
 | --- | --- | --- | --- |
 | **Civora** | AI-powered urban intelligence platform for clearer, safer, and more connected citizen experiences. Explore city signals, understand locality patterns, report civic issues, and learn from evidence-backed knowledge. | React, TypeScript, Vite, FastAPI, Python, PostgreSQL, Leaflet, LangGraph | [Live](https://civora-city.vercel.app) - [Code](https://github.com/rohinichaudhary11/Civora-AI-Powered-Urban-Intelligence) |
 | **WasteWise** | AI-assisted food demand forecasting and waste analytics for restaurants and college canteens. Record preparation and leftovers, review explainable plans, and track sustainability outcomes. | React, Node.js, Express, MongoDB, FastAPI, Python, scikit-learn | [Live](https://wastewise-web-rho.vercel.app/) - [Code](https://github.com/rohinichaudhary11/Wastewise-Smart-Food-Waste-Predictor) |
-| **InnerGlow** | Emotion-aware wellbeing companion with private journaling, mood tracking, guided self-care, and supportive AI conversations. | React, TypeScript, Vite, FastAPI, Python, MongoDB, PyTorch, scikit-learn | [Live](https://inner-glow-rho.vercel.app/) - [Code](https://github.com/rohinichaudhary11/InnerGlow) |
 | **UPI Fraud Detection** | Interactive application for analyzing UPI transactions with a trained machine-learning model and balance-based fraud rules. | Python, Flask, scikit-learn, Jupyter | [Live](https://upi-fraud-detection-rohini.onrender.com/) - [Code](https://github.com/rohinichaudhary11/UPI-Fraud-Detection) |
 
 <p align="center">
