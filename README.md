@@ -15,7 +15,7 @@
 <p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence and machine learning, combining technical problem-solving with thoughtful user experiences.</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F472B6&height=70&section=header&text=About&fontSize=34&fontColor=F1F5F9" alt="About" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=About&fontSize=34&fontColor=F1F5F9" alt="About" width="100%">
 </p>
 
 - 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
@@ -25,7 +25,7 @@
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F472B6&height=70&section=header&text=Tech%20stack&fontSize=34&fontColor=F1F5F9" alt="Tech stack" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=Tech%20stack&fontSize=34&fontColor=F1F5F9" alt="Tech stack" width="100%">
 </p>
 
 <div align="center">
@@ -57,7 +57,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F472B6&height=70&section=header&text=Projects&fontSize=34&fontColor=F1F5F9" alt="Projects" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=Projects&fontSize=34&fontColor=F1F5F9" alt="Projects" width="100%">
 </p>
 
 | Project | What it does | Stack | Links |
@@ -67,7 +67,7 @@
 | **UPI Fraud Detection** | Interactive application for analyzing UPI transactions with a trained machine-learning model and balance-based fraud rules. | Python, Flask, scikit-learn, Jupyter | [Live](https://upi-fraud-detection-rohini.onrender.com/) - [Code](https://github.com/rohinichaudhary11/UPI-Fraud-Detection) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F472B6&height=70&section=header&text=GitHub%20Stats&fontSize=34&fontColor=F1F5F9" alt="GitHub Stats" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=GitHub%20Stats&fontSize=34&fontColor=F1F5F9" alt="GitHub Stats" width="100%">
 </p>
 
 <div align="center">
@@ -86,7 +86,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F472B6&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
 </p>
 
 - **Master of Computer Applications** — KIET Group of Institutions, Ghaziabad (2025–2027)
