@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:DB2777,100:1F1235&height=220&section=header&text=Rohini%20Chaudhary&fontSize=54&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Rohini Chaudhary header" width="100%">
+<img src="./assets/full-stack-banner.svg" alt="Rohini Chaudhary — Full-Stack Developer" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=DB2777&center=true&vCenter=true&width=860&height=55&lines=Full-Stack+Developer;Machine+Learning+Enthusiast;Python+Developer;Building+Intelligent+Applications" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=850&color=DB2777&center=true&vCenter=true&width=860&height=55&lines=Full-Stack+Developer;Machine+Learning+Enthusiast;Building+Intelligent+Applications" alt="Typing animation">
 
 <p>
   <a href="https://www.linkedin.com/in/rohinichaudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
