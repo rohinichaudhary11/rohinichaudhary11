@@ -106,4 +106,4 @@ Thanks for visiting my GitHub profile. Let's build something meaningful together
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1235,50:F472B6,100:140D28&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1235,50:EC4899,100:140D28&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
