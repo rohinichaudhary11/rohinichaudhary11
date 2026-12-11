@@ -6,8 +6,8 @@
 
 <p>
   <a href="https://www.linkedin.com/in/rohinichaudhary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=rohinichaudhary11&label=Profile%20views&color=DB2777&style=for-the-badge" alt="Profile views">
+  <a href="mailto:rohini.chaudhary1108@gmail.com"><img src="https://img.shields.io/badge/Email-C86B9F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=rohinichaudhary11&label=Profile%20views&color=F9A8D4&style=for-the-badge" alt="Profile views">
 </p>
 
 </div>
@@ -15,7 +15,7 @@
 <p align="center"><b>Hello! I'm Rohini Chaudhary, an MCA student and developer interested in building intelligent, practical and user-focused applications.</b><br>I work across full-stack development, artificial intelligence and machine learning, combining technical problem-solving with thoughtful user experiences.</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:DB2777&height=70&section=header&text=About&fontSize=34&fontColor=F1F5F9" alt="About" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F9A8D4&height=70&section=header&text=About&fontSize=34&fontColor=F1F5F9" alt="About" width="100%">
 </p>
 
 - 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
@@ -25,7 +25,7 @@
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:DB2777&height=70&section=header&text=Tech%20stack&fontSize=34&fontColor=F1F5F9" alt="Tech stack" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F9A8D4&height=70&section=header&text=Tech%20stack&fontSize=34&fontColor=F1F5F9" alt="Tech stack" width="100%">
 </p>
 
 <div align="center">
@@ -57,7 +57,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:DB2777&height=70&section=header&text=Projects&fontSize=34&fontColor=F1F5F9" alt="Projects" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F9A8D4&height=70&section=header&text=Projects&fontSize=34&fontColor=F1F5F9" alt="Projects" width="100%">
 </p>
 
 | Project | What it does | Stack | Links |
@@ -67,7 +67,7 @@
 | **UPI Fraud Detection** | Interactive application for analyzing UPI transactions with a trained machine-learning model and balance-based fraud rules. | Python, Flask, scikit-learn, Jupyter | [Live](https://upi-fraud-detection-rohini.onrender.com/) - [Code](https://github.com/rohinichaudhary11/UPI-Fraud-Detection) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:DB2777&height=70&section=header&text=GitHub%20Stats&fontSize=34&fontColor=F1F5F9" alt="GitHub Stats" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F9A8D4&height=70&section=header&text=GitHub%20Stats&fontSize=34&fontColor=F1F5F9" alt="GitHub Stats" width="100%">
 </p>
 
 <div align="center">
@@ -75,7 +75,7 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohinichaudhary11&theme=github_dark" height="190" alt="GitHub stats">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rohinichaudhary11&theme=github_dark" height="190" alt="Top languages">
 <br>
-<img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=1F1235&ring=DB2777&fire=F9A8D4&currStreakLabel=DB2777" width="80%" alt="GitHub streak">
+<img src="https://streak-stats.demolab.com?user=rohinichaudhary11&theme=tokyonight&hide_border=true&background=1F1235&ring=F9A8D4&fire=F9A8D4&currStreakLabel=F9A8D4" width="80%" alt="GitHub streak">
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohinichaudhary11/rohinichaudhary11/output/github-snake-dark.svg">
@@ -86,7 +86,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:DB2777&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:F9A8D4&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
 </p>
 
 - **Master of Computer Applications** — KIET Group of Institutions, Ghaziabad (2025–2027)
@@ -106,4 +106,4 @@ Thanks for visiting my GitHub profile. Let's build something meaningful together
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1235,50:DB2777,100:140D28&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1235,50:F9A8D4,100:140D28&height=120&section=footer&animation=twinkling" alt="Animated footer" width="100%">
