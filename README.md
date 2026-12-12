@@ -21,7 +21,7 @@
 - 🎓 Pursuing a **Master of Computer Applications** at KIET Group of Institutions, Ghaziabad.
 - 🤖 Interested in AI-powered products, applied machine learning, RAG and practical full-stack applications.
 - 🧩 Building end-to-end applications with Python, JavaScript, React, backend services and data-driven workflows.
-- 📚 Exploring Java, data structures and algorithms, backend development and data-driven workflows.
+- 📚 Exploring data structures and algorithms, backend development and data-driven workflows.
 - 🤝 Serving as a **Student Placement Coordinator (SPC)** and enjoying collaboration, learning and useful software.
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 **Programming languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
 
 **Frontend development**
 
