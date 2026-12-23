@@ -40,7 +40,7 @@
 
 **Backend development**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 **Databases**
 
@@ -62,7 +62,7 @@
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **Civora** | AI-powered urban intelligence platform for clearer, safer, and more connected citizen experiences. Explore city signals, understand locality patterns, report civic issues, and learn from evidence-backed knowledge. | React, TypeScript, Vite, Django, Python, PostgreSQL, Leaflet, LangGraph | [Live](https://civora-city.vercel.app) - [Code](https://github.com/rohinichaudhary11/Civora-AI-Powered-Urban-Intelligence) |
+| **JanSetu** | AI-assisted urban intelligence platform for exploring civic incidents, understanding city patterns, and helping communities make informed decisions, with bilingual English and Hindi support. | React, TypeScript, Vite, Django, Python, PostgreSQL, Leaflet, scikit-learn | [Live](https://jansetu-india.vercel.app) - [Code](https://github.com/rohinichaudhary11/JanSetu) |
 | **WasteWise** | AI-assisted food demand forecasting and waste analytics for restaurants and college canteens. Record preparation and leftovers, review explainable plans, and track sustainability outcomes. | React, Node.js, Express, MongoDB, FastAPI, Python, scikit-learn, XGBoost | [Live](https://wastewise-web-rho.vercel.app/) - [Code](https://github.com/rohinichaudhary11/Wastewise-Smart-Food-Waste-Predictor) |
 | **UPI Fraud Detection** | Interactive application for analyzing UPI transactions with a trained machine-learning model and balance-based fraud rules. | Python, Flask, scikit-learn, Jupyter | [Live](https://upi-fraud-detection-rohini.onrender.com/) - [Code](https://github.com/rohinichaudhary11/UPI-Fraud-Detection) |
 
