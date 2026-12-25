@@ -91,15 +91,17 @@
 
 <div align="center">
 
-<a href="https://github.com/rohinichaudhary11?tab=achievements">
-  <img src="https://img.shields.io/badge/View%20GitHub%20Achievements-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements" width="360">
+<a href="https://github.com/rohinichaudhary11?achievement=pull-shark&tab=achievements">
+  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark achievement" width="108" height="108" style="padding: 8px; background: #151A22; border-radius: 16px;">
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/rohinichaudhary11?achievement=yolo&tab=achievements">
+  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO achievement" width="108" height="108" style="padding: 8px; background: #151A22; border-radius: 16px;">
 </a>
 
 <br><br>
 
-<strong>New GitHub achievements will appear automatically on my profile.</strong>
-<br>
-<sub>Click the button above to view the latest badges and milestones.</sub>
+<a href="https://github.com/rohinichaudhary11?tab=achievements"><strong>View all GitHub achievements</strong></a>
 
 </div>
 
