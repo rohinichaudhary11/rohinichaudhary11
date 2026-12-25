@@ -91,7 +91,15 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rohinichaudhary11&theme=algolia&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=4" alt="GitHub achievements and trophies" width="90%">
+<a href="https://github.com/rohinichaudhary11?tab=achievements">
+  <img src="https://img.shields.io/badge/View%20GitHub%20Achievements-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements" width="360">
+</a>
+
+<br><br>
+
+<strong>New GitHub achievements will appear automatically on my profile.</strong>
+<br>
+<sub>Click the button above to view the latest badges and milestones.</sub>
 
 </div>
 
