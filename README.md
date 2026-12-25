@@ -86,6 +86,16 @@
 </div>
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=Achievements&fontSize=34&fontColor=F1F5F9" alt="Achievements" width="100%">
+</p>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=rohinichaudhary11&theme=algolia&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=4" alt="GitHub achievements and trophies" width="90%">
+
+</div>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1F1235,100:EC4899&height=70&section=header&text=Education&fontSize=34&fontColor=F1F5F9" alt="Education" width="100%">
 </p>
 
