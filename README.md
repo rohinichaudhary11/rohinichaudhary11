@@ -99,10 +99,6 @@
   <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO achievement" width="108" height="108" style="padding: 8px; background: #151A22; border-radius: 16px;">
 </a>
 
-<br><br>
-
-<a href="https://github.com/rohinichaudhary11?tab=achievements"><strong>View all GitHub achievements</strong></a>
-
 </div>
 
 <p align="center">
